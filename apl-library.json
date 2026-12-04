@@ -1,0 +1,20 @@
+{
+  "name": "txtorcon",
+  "package": "txtorcon",
+  "version": "1.0.0",
+  "title": "مكتبة txtorcon — مكتبة twisted للغة APL للغة APL",
+  "description": "مكتبة twisted للغة APL. كلمات عربية للغة APL تلف حزمة twisted.",
+  "entry": "txtorcon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "txtorcon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "txtorcon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-txtorcon"
+}
