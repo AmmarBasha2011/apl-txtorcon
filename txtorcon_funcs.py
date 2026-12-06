@@ -3148,7 +3148,6 @@ TXTORCON_FUNCS = {
     "تويستيد_كونتش_سكريبتس_كفتب_دو_كونيكت": "twisted.conch.scripts.cftp.doConnect",
     "تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت": "twisted.conch.scripts.cftp.StdioClient",
     "تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت_سطر_ريسيفيد": "twisted.conch.scripts.cftp.StdioClient.lineReceived",
-    "تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت_كمد_?": "twisted.conch.scripts.cftp.StdioClient.cmd_?",
     "تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت_كمد_CD": "twisted.conch.scripts.cftp.StdioClient.cmd_CD",
     "تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت_كمد_CHGRP": "twisted.conch.scripts.cftp.StdioClient.cmd_CHGRP",
     "تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت_كمد_CHMOD": "twisted.conch.scripts.cftp.StdioClient.cmd_CHMOD",
