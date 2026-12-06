@@ -24,7 +24,7 @@ pip install txtorcon
 
 ## الكلمات اللي بتضيفها
 
-**6660 عنصراً عربياً** (الدوال: 5660، الثوابت: 1000).
+**6659 عنصراً عربياً** (الدوال: 5659، الثوابت: 1000).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -3167,7 +3167,6 @@ pip install txtorcon
 | `تويستيد_كونتش_سكريبتس_كفتب_دو_كونيكت` | `twisted.conch.scripts.cftp.doConnect` | دالة |
 | `تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت` | `twisted.conch.scripts.cftp.StdioClient` | دالة |
 | `تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت_سطر_ريسيفيد` | `twisted.conch.scripts.cftp.StdioClient.lineReceived` | دالة |
-| `تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت_كمد_?` | `twisted.conch.scripts.cftp.StdioClient.cmd_?` | دالة |
 | `تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت_كمد_CD` | `twisted.conch.scripts.cftp.StdioClient.cmd_CD` | دالة |
 | `تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت_كمد_CHGRP` | `twisted.conch.scripts.cftp.StdioClient.cmd_CHGRP` | دالة |
 | `تويستيد_كونتش_سكريبتس_كفتب_ستديو_كلينت_كمد_CHMOD` | `twisted.conch.scripts.cftp.StdioClient.cmd_CHMOD` | دالة |
