@@ -1,0 +1,15 @@
+{
+ "lib": "txtorcon",
+ "published_words": 6660,
+ "published_funcs": 5660,
+ "published_consts": 1000,
+ "dropped_syntax": 1,
+ "dropped_paths": [
+  "twisted.conch.scripts.cftp.StdioClient.cmd_?"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 6659,
+ "after_funcs": 5659,
+ "after_consts": 1000,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
